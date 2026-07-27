@@ -1,0 +1,6 @@
+SQLAlchemy==2.0.49
+pydantic==2.13.3
+pydantic_core==2.46.3
+grpcio==1.80.0
+grpcio-tools==1.80.0
+protobuf==6.33.6
